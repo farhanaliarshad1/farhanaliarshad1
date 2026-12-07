@@ -14,8 +14,6 @@
 
 <p align="center"><b>I build and evaluate Agentic AI and RAG systems using LLMs, Python and modern AI engineering practices, turning complex business problems into reliable, measurable solutions.</b></p>
 
-### Selected work
-
 | Project | What it does | Result |
 |---|---|---|
 | **[ARGUS](https://github.com/farhanaliarshad1/argus-gateway)** · [demo](https://argus-gateway.vercel.app) | Gateway that checks an AI agent's intended action and blocks unauthorized ones before they run. AI Agent Olympics, Milan AI Week. | 40+ adversarial scenarios, &lt;200 ms alerts |
