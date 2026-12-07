@@ -12,7 +12,7 @@
 
 <br>
 
-<p align="center"><b>I build AI agents and RAG systems in Python, and measure every one before I ship it.</b></p>
+<p align="center"><b>I build agentic RAG systems that solve real business problems, and I measure each one before it ships.</b></p>
 
 ### Selected work
 
