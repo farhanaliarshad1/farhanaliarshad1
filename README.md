@@ -12,7 +12,7 @@
 
 <br>
 
-<p align="center"><b>I build agentic RAG systems that solve real business problems, and I measure each one before it ships.</b></p>
+<p align="center"><b>I build and evaluate Agentic AI and RAG systems using LLMs, Python and modern AI engineering practices, turning complex business problems into reliable, measurable solutions.</b></p>
 
 ### Selected work
 
