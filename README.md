@@ -12,7 +12,7 @@
 
 <br>
 
-M.Sc. NLP student at the University of Trier. I build AI agents, RAG systems and workflow automation in Python. I come from software test automation, so evaluation is part of how I build: every project below has a number attached.
+<p align="center"><b>I build AI agents and RAG systems in Python, and measure every one before I ship it.</b></p>
 
 ### Selected work
 
