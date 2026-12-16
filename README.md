@@ -10,8 +10,6 @@ Hi, I'm Farhan, an AI Engineer focused on Agentic AI and LLM evaluation.
 
 I build and evaluate AI agents and RAG systems, testing decision making, retrieval accuracy and response quality. With a background in QA automation, I bring a testing mindset to AI: measurable metrics, reliable benchmarks and regression checks.
 
-Currently completing my M.Sc. in Natural Language Processing at the University of Trier.
-
 ## Current Work
 
 - AI agent evaluation: test cases, adversarial scenarios and regression checks
