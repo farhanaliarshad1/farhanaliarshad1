@@ -6,7 +6,11 @@
 
 ## About Me
 
-Hi, I'm Farhan, an AI engineer focused on evaluating AI agents and LLM based applications. I design test cases, adversarial scenarios and metrics that show whether an agent picks the right action, a RAG system finds the right source and an LLM answer can be trusted. My background in software QA and test automation means I treat AI evaluation like testing: a fixed test set, a baseline to beat and checks that run again after every change. I am studying for my M.Sc. in Natural Language Processing at the University of Trier.
+Hi, I'm Farhan, an AI Engineer focused on Agentic AI and LLM evaluation.
+
+I build and evaluate AI agents and RAG systems, testing decision making, retrieval accuracy and response quality. With a background in QA automation, I bring a testing mindset to AI: measurable metrics, reliable benchmarks and regression checks.
+
+Currently completing my M.Sc. in Natural Language Processing at the University of Trier.
 
 ## Current Work
 
