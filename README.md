@@ -1,6 +1,6 @@
 # Farhan Ali Arshad
 
-**AI Engineer | Agent Evaluation | Agentic AI and RAG | M.Sc. NLP, University of Trier**
+**AI Engineer (Focus on Evaluation) | Agent Evaluation | Agentic AI and RAG**
 
 [Portfolio](https://farhanaliarshad1.github.io) · [Ask my resume](https://farhanaliarshad1.github.io/#ask) · [LinkedIn](https://www.linkedin.com/in/farhan-ali-arshad/) · [Email](mailto:farhanali.arshad217@gmail.com) · [Kaggle](https://www.kaggle.com/farhanaliarshad)
 
