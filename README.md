@@ -4,11 +4,13 @@
 
 [Portfolio](https://farhanaliarshad1.github.io) · [Ask my resume](https://farhanaliarshad1.github.io/#ask) · [LinkedIn](https://www.linkedin.com/in/farhan-ali-arshad/) · [Email](mailto:farhanali.arshad217@gmail.com) · [Kaggle](https://www.kaggle.com/farhanaliarshad)
 
-## About Me
+## 👋 Hey! I'm Farhan
 
-Hi, I'm Farhan, an AI Engineer focused on Agentic AI and LLM evaluation.
+I've always liked finding the bug before the user does.
 
-I build and evaluate AI agents and RAG systems, testing decision making, retrieval accuracy and response quality. With a background in QA automation, I bring a testing mindset to AI: measurable metrics, reliable benchmarks and regression checks.
+I started my career in software QA, writing Cypress and Playwright tests for enterprise web apps and medical software, and chasing production bugs down to their root cause. The best part was never the bug itself. It was helping a team ship something that simply works for the people who use it.
+
+Today I bring the same mindset to AI. Agents fail in new ways: they pick the wrong tool, retrieve the wrong document or give a confident answer that is wrong. So I build AI agents and RAG systems, and then I try to break them with test cases, adversarial scenarios and clear metrics, so teams can ship AI their users can rely on.
 
 ## Current Work
 
@@ -20,6 +22,8 @@ I build and evaluate AI agents and RAG systems, testing decision making, retriev
 
 ## Featured Projects
 
+Here are some of my favourites:
+
 - **[ARGUS](https://github.com/farhanaliarshad1/argus-gateway)**: Gateway that blocks unauthorized AI agent actions before they run. 100% recall on 2,240 test scenarios (team project, I built the backend).
 - **[Tiny-Kundenservice DE](https://github.com/farhanaliarshad1/tiny-kundenservice-tts)**: 21.4 MB German text-to-speech model that runs on CPU. 39 ms latency, 2.2% WER vs. 3.8% for Piper.
 - **[MediRAG](https://github.com/farhanaliarshad1/MediRAG)**: Clinical RAG over WHO/NICE guidelines and OpenFDA with source-cited, validated output.
@@ -28,3 +32,5 @@ I build and evaluate AI agents and RAG systems, testing decision making, retriev
 ## Tech Stack
 
 Python · LangGraph · LangChain · MCP · OpenAI / Gemini APIs · RAGAS · Langfuse · FAISS · PyTorch · Hugging Face · FastAPI · Docker · Playwright · Cypress · n8n
+
+Found a bug in one of my projects? Open an issue, I'd love to see it. :octocat:
