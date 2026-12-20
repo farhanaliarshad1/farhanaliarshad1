@@ -14,11 +14,12 @@ Today I bring the same mindset to AI. Agents fail in new ways: they pick the wro
 
 ## Current Work
 
-- AI agent evaluation: test cases, adversarial scenarios and regression checks
-- Agentic AI applications with LangGraph and LangChain
-- RAG applications with hybrid search, reranking and RAGAS evaluation
-- Workflow automation with n8n and LLM APIs
-- Fine-tuning small models for real-world use (German speech on CPU)
+- **Agent evaluation:** testing tool choice, actions and final answers against defined test cases and adversarial scenarios before each release
+- **RAG evaluation:** RAGAS scoring together with Recall@k and MRR, always measured against a baseline
+- **Tracing and debugging:** following agent runs step by step with Langfuse and structured logs to find where they go wrong
+- **Regression testing for AI:** fixed evaluation sets that run again after every prompt, model or retrieval change
+- **Building the systems I test:** agentic applications with LangGraph and LangChain, and RAG pipelines with hybrid search and reranking
+- **Model benchmarking:** fine-tuned small models measured on held-out data (word error rate, latency, size) against existing baselines
 
 ## Featured Projects
 
