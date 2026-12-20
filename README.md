@@ -8,7 +8,7 @@
 
 I've always liked finding the bug before the user does.
 
-I started my career in software QA, writing Cypress and Playwright tests for enterprise web apps and medical software, and chasing production bugs down to their root cause. The best part was never the bug itself. It was helping a team ship something that simply works for the people who use it.
+I started my career in software QA, writing Cypress and Playwright tests for enterprise web applications, and chasing production bugs down to their root cause. The best part was never the bug itself. It was helping a team ship something that simply works for the people who use it.
 
 Today I bring the same mindset to AI. Agents fail in new ways: they pick the wrong tool, retrieve the wrong document or give a confident answer that is wrong. So I build AI agents and RAG systems, and then I try to break them with test cases, adversarial scenarios and clear metrics, so teams can ship AI their users can rely on.
 
