@@ -26,7 +26,7 @@ Here are some of my favourites:
 
 - **[ARGUS](https://github.com/farhanaliarshad1/argus-gateway)**: Gateway that blocks unauthorized AI agent actions before they run. 100% recall on 2,240 test scenarios (team project, I built the backend).
 - **[Tiny-Kundenservice DE](https://github.com/farhanaliarshad1/tiny-kundenservice-tts)**: 21.4 MB German text-to-speech model that runs on CPU. 39 ms latency, 2.2% WER vs. 3.8% for Piper.
-- **[MediRAG](https://github.com/farhanaliarshad1/MediRAG)**: Clinical RAG over WHO/NICE guidelines and OpenFDA with source-cited, validated output.
+- **[Image Captioning: CNN to Transformers](https://github.com/farhanaliarshad1/image-captioning-cnn-to-transformers)**: Seminar paper comparing CNN-RNN and Transformer captioning models, with a VGG16 + LSTM caption generator in TensorFlow and Keras.
 - **[German Harmful Content Detection](https://github.com/farhanaliarshad1/german-harmful-content-detection)**: Transformers vs. LLM prompting on German fake news, hate speech and toxicity. 91% accuracy.
 
 ## Tech Stack
